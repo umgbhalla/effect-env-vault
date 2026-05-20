@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.env
+.env.*
+!.env.vault
+.env-vault-keys
+*.local
+*.log
+.DS_Store
